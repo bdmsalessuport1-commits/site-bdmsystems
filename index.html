@@ -1,0 +1,1055 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="BDM Systems - Soluții performante pentru construcții sănătoase. Acoperiș Sănătos, Tâmplărie Sănătoasă, Izolații Sănătoase. Peste 15 ani de experiență, 4000+ proiecte finalizate." />
+  <meta name="keywords" content="BDM Systems, acoperis sanatos, tamplarie sanatoasa, izolatii sanatoase, tigla metalica, ferestre PVC, izolatie suflata, Bucuresti" />
+  <title>BDM Systems — Construcții Sănătoase</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVIGATION
+  ============================================================ -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#" class="nav__logo">
+        <span class="logo-bdm">BDM</span>
+        <span class="logo-systems">SYSTEMS</span>
+      </a>
+
+      <ul class="nav__list" id="navList">
+        <li><a href="#home" class="nav__link active">Acasă</a></li>
+        <li><a href="#about" class="nav__link">Despre Noi</a></li>
+        <li class="nav__item--dropdown">
+          <a href="#divisions" class="nav__link">Divizii <i class="fas fa-chevron-down nav__chevron"></i></a>
+          <ul class="nav__dropdown">
+            <li><a href="#acoperis" class="nav__dropdown-link"><i class="fas fa-home"></i> Acoperiș Sănătos</a></li>
+            <li><a href="#tamplarie" class="nav__dropdown-link"><i class="fas fa-window-maximize"></i> Tâmplărie Sănătoasă</a></li>
+            <li><a href="#izolatii" class="nav__dropdown-link"><i class="fas fa-leaf"></i> Izolații Sănătoase</a></li>
+          </ul>
+        </li>
+        <li><a href="#proiecte" class="nav__link">Proiecte</a></li>
+        <li><a href="#testimoniale" class="nav__link">Testimoniale</a></li>
+        <li><a href="#contact" class="nav__link">Contact</a></li>
+      </ul>
+
+      <div class="nav__actions">
+        <a href="tel:0756034734" class="nav__phone">
+          <i class="fas fa-phone"></i>
+          <span>0756.034.734</span>
+        </a>
+        <button class="nav__cta btn btn--primary" onclick="scrollToSection('contact')">Ofertă Gratuită</button>
+        <button class="nav__hamburger" id="hamburger" aria-label="Meniu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ============================================================
+       HERO SECTION
+  ============================================================ -->
+  <section class="hero" id="home">
+    <div class="hero__bg">
+      <div class="hero__overlay"></div>
+      <div class="hero__particles" id="particles"></div>
+    </div>
+
+    <div class="hero__content container">
+      <div class="hero__badge">
+        <i class="fas fa-award"></i>
+        <span>15+ Ani de Excelență · 4.000+ Proiecte Finalizate</span>
+      </div>
+
+      <h1 class="hero__title">
+        Construim pentru
+        <span class="hero__title--accent">Totdeauna</span>
+      </h1>
+
+      <p class="hero__subtitle">
+        Soluții complete și sănătoase pentru casa ta — de la acoperiș și tâmplărie<br class="hero__br" />
+        până la izolații naturale. Calitate fără compromisuri.
+      </p>
+
+      <div class="hero__divisions">
+        <div class="hero__division" onclick="scrollToSection('acoperis')">
+          <div class="hero__division-icon">
+            <i class="fas fa-home"></i>
+          </div>
+          <span>Acoperiș Sănătos</span>
+        </div>
+        <div class="hero__division" onclick="scrollToSection('tamplarie')">
+          <div class="hero__division-icon">
+            <i class="fas fa-window-restore"></i>
+          </div>
+          <span>Tâmplărie Sănătoasă</span>
+        </div>
+        <div class="hero__division" onclick="scrollToSection('izolatii')">
+          <div class="hero__division-icon">
+            <i class="fas fa-leaf"></i>
+          </div>
+          <span>Izolații Sănătoase</span>
+        </div>
+      </div>
+
+      <div class="hero__cta-group">
+        <button class="btn btn--primary btn--lg" onclick="scrollToSection('contact')">
+          <i class="fas fa-calculator"></i>
+          Solicită Ofertă Gratuită
+        </button>
+        <button class="btn btn--outline-light btn--lg" onclick="scrollToSection('proiecte')">
+          <i class="fas fa-images"></i>
+          Vezi Proiectele Noastre
+        </button>
+      </div>
+    </div>
+
+    <div class="hero__scroll-indicator">
+      <div class="hero__scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       STATS BAR
+  ============================================================ -->
+  <section class="stats">
+    <div class="container stats__grid">
+      <div class="stat-item" data-value="15" data-suffix="+">
+        <span class="stat-number">0</span>
+        <span class="stat-label">Ani Experiență</span>
+      </div>
+      <div class="stat-item" data-value="4000" data-suffix="+">
+        <span class="stat-number">0</span>
+        <span class="stat-label">Proiecte Finalizate</span>
+      </div>
+      <div class="stat-item" data-value="50" data-suffix="km">
+        <span class="stat-number">0</span>
+        <span class="stat-label">Raza de Montaj</span>
+      </div>
+      <div class="stat-item" data-value="50" data-suffix=" ani">
+        <span class="stat-number">0</span>
+        <span class="stat-label">Garanție Maximă</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       ABOUT SECTION
+  ============================================================ -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about__grid">
+        <div class="about__visual">
+          <div class="about__image-wrapper">
+            <div class="about__image about__image--main">
+              <div class="about__image-placeholder">
+                <i class="fas fa-building"></i>
+                <span>Showroom BDM Systems</span>
+                <small>Prelungirea Ghencea 95C, București</small>
+              </div>
+            </div>
+            <div class="about__badge-floating">
+              <i class="fas fa-shield-alt"></i>
+              <div>
+                <strong>100% Sănătos</strong>
+                <span>Fără chimicale dăunătoare</span>
+              </div>
+            </div>
+            <div class="about__years-badge">
+              <strong>15</strong>
+              <span>Ani</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about__content">
+          <div class="section-label">Despre BDM Systems</div>
+          <h2 class="section-title">
+            Standardul de <em>Excelență</em><br />
+            în Construcții Sănătoase
+          </h2>
+          <p class="about__lead">
+            BDM Systems a fost fondată în 2010 cu o viziune clară: să aducă pe piața românească
+            soluții de construcție care să respecte atât standardele de durabilitate, cât și sănătatea
+            oamenilor și a mediului înconjurător.
+          </p>
+          <p class="about__text">
+            Sub conducerea fondatorului <strong>Mircea Barticel</strong>, compania a crescut organic,
+            ajungând la peste <strong>60 de specialiști</strong> și 3 divizii distincte, fiecare dedicată
+            unui aspect esențial al casei tale. Motto-ul nostru rămâne neschimbat:
+          </p>
+          <blockquote class="about__quote">
+            <i class="fas fa-quote-left"></i>
+            <p>„Atunci când construiești, să te gândești că o faci pentru totdeauna."</p>
+            <footer>— Mircea Barticel, CEO & Fondator</footer>
+          </blockquote>
+
+          <div class="about__values">
+            <div class="about__value">
+              <div class="about__value-icon"><i class="fas fa-check-circle"></i></div>
+              <div>
+                <strong>Transparență totală</strong>
+                <span>Fără costuri ascunse, fără surprize</span>
+              </div>
+            </div>
+            <div class="about__value">
+              <div class="about__value-icon"><i class="fas fa-check-circle"></i></div>
+              <div>
+                <strong>Materiale certificate</strong>
+                <span>Parteneri europeni de top</span>
+              </div>
+            </div>
+            <div class="about__value">
+              <div class="about__value-icon"><i class="fas fa-check-circle"></i></div>
+              <div>
+                <strong>Montaj profesional</strong>
+                <span>Echipe proprii, calificate</span>
+              </div>
+            </div>
+            <div class="about__value">
+              <div class="about__value-icon"><i class="fas fa-check-circle"></i></div>
+              <div>
+                <strong>Garanție extinsă</strong>
+                <span>Până la 50 de ani</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about__partners">
+            <span class="about__partners-label">Parteneri de încredere:</span>
+            <div class="about__partners-logos">
+              <div class="partner-chip"><i class="fas fa-industry"></i> Bilka Steel</div>
+              <div class="partner-chip"><i class="fas fa-industry"></i> Decra</div>
+              <div class="partner-chip"><i class="fas fa-industry"></i> Budmat</div>
+              <div class="partner-chip"><i class="fas fa-tree"></i> STEICO</div>
+              <div class="partner-chip"><i class="fas fa-certificate"></i> IFT Rosenheim</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       DIVISIONS — ACOPERIS SANATOS
+  ============================================================ -->
+  <section class="division division--dark" id="acoperis">
+    <div class="division__bg division__bg--acoperis"></div>
+    <div class="container">
+      <div class="division__grid division__grid--reverse">
+        <div class="division__content">
+          <div class="division__label">
+            <span class="division__number">01</span>
+            <span class="division__tag">Divizia I</span>
+          </div>
+          <h2 class="division__title">
+            Acoperiș <em>Sănătos</em>
+          </h2>
+          <p class="division__lead">
+            Sistemul complet de acoperiș realizat cu țiglă metalică de calitate superioară,
+            conceput pentru a dura <strong>până la 50 de ani</strong> fără a compromite sănătatea
+            ta sau a mediului.
+          </p>
+
+          <div class="division__features">
+            <div class="division__feature">
+              <i class="fas fa-shield-alt"></i>
+              <div>
+                <strong>Durabilitate extremă</strong>
+                <p>Garanții de 10, 15, 30, 40 și chiar 50 de ani pentru produsele noastre premium</p>
+              </div>
+            </div>
+            <div class="division__feature">
+              <i class="fas fa-snowflake"></i>
+              <div>
+                <strong>Folie anticondens performantă</strong>
+                <p>Rezistentă la temperaturi extreme, de la -30°C la +120°C</p>
+              </div>
+            </div>
+            <div class="division__feature">
+              <i class="fas fa-wind"></i>
+              <div>
+                <strong>Sistem de ventilare integrat</strong>
+                <p>Elimină condensul și prelungește viața structurii acoperișului</p>
+              </div>
+            </div>
+            <div class="division__feature">
+              <i class="fas fa-truck"></i>
+              <div>
+                <strong>Livrare în 72 ore</strong>
+                <p>Transport gratuit în toată țara · Montaj în București și 50km împrejurimi</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="division__products">
+            <h4>Produse disponibile:</h4>
+            <div class="product-tags">
+              <span>Țiglă metalică</span>
+              <span>Tablă cutată</span>
+              <span>Tablă fălțuită</span>
+              <span>Sisteme de scurgere</span>
+              <span>Folie anticondens</span>
+              <span>Ferestre mansardă</span>
+              <span>Hidroizolații</span>
+              <span>Sisteme degivrare</span>
+            </div>
+          </div>
+
+          <div class="division__warning">
+            <i class="fas fa-exclamation-triangle"></i>
+            <p>Peste <strong>90% din acoperișurile instalate</strong> în ultimii 15 ani suferă de vicii ascunse care le scurtează viața la doar 20 de ani. Alege corect de la început.</p>
+          </div>
+
+          <div class="division__cta-group">
+            <button class="btn btn--gold" onclick="scrollToSection('contact')">
+              <i class="fas fa-ruler-combined"></i>
+              Măsurătoare Gratuită
+            </button>
+            <button class="btn btn--outline-white" onclick="scrollToSection('proiecte')">
+              <i class="fas fa-eye"></i>
+              Vezi Proiecte
+            </button>
+          </div>
+        </div>
+
+        <div class="division__visual">
+          <div class="division__mockup division__mockup--acoperis">
+            <div class="mockup-house">
+              <div class="mockup-roof">
+                <div class="roof-tile"></div>
+                <div class="roof-tile"></div>
+                <div class="roof-tile"></div>
+                <div class="roof-tile"></div>
+                <div class="roof-tile"></div>
+                <div class="roof-tile"></div>
+                <div class="roof-tile"></div>
+              </div>
+              <div class="mockup-house-body">
+                <div class="mockup-window"></div>
+                <div class="mockup-window"></div>
+              </div>
+            </div>
+            <div class="mockup-badge-floating">
+              <i class="fas fa-star"></i>
+              <div>
+                <strong>50 Ani</strong>
+                <span>Garanție</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       DIVISIONS — TAMPLARIE SANATOASA
+  ============================================================ -->
+  <section class="division division--light" id="tamplarie">
+    <div class="container">
+      <div class="division__grid">
+        <div class="division__visual">
+          <div class="division__mockup division__mockup--tamplarie">
+            <div class="window-showcase">
+              <div class="window-frame window-frame--large">
+                <div class="window-glass">
+                  <div class="window-reflection"></div>
+                </div>
+                <div class="window-handle"></div>
+              </div>
+              <div class="window-frame window-frame--small">
+                <div class="window-glass">
+                  <div class="window-reflection"></div>
+                </div>
+              </div>
+            </div>
+            <div class="mockup-cert">
+              <i class="fas fa-certificate"></i>
+              <div>
+                <strong>IFT Rosenheim</strong>
+                <span>Certificat European</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="division__content">
+          <div class="division__label">
+            <span class="division__number division__number--dark">02</span>
+            <span class="division__tag division__tag--dark">Divizia II</span>
+          </div>
+          <h2 class="division__title division__title--dark">
+            Tâmplărie <em>Sănătoasă</em>
+          </h2>
+          <p class="division__lead division__lead--dark">
+            Sisteme de ferestre și uși PVC certificate la cel mai înalt standard european —
+            <strong>IFT Rosenheim</strong> — montate la standardul caselor pasive NZeb.
+          </p>
+
+          <div class="division__features division__features--dark">
+            <div class="division__feature division__feature--dark">
+              <i class="fas fa-certificate"></i>
+              <div>
+                <strong>Certificat IFT Rosenheim</strong>
+                <p>Standardul european de testare pentru sisteme de tâmplărie PVC</p>
+              </div>
+            </div>
+            <div class="division__feature division__feature--dark">
+              <i class="fas fa-thermometer-half"></i>
+              <div>
+                <strong>Sticlă termoizolantă triplu strat</strong>
+                <p>Eficiență energetică maximă, confort termic tot anul</p>
+              </div>
+            </div>
+            <div class="division__feature division__feature--dark">
+              <i class="fas fa-lock"></i>
+              <div>
+                <strong>Feronerie premium</strong>
+                <p>Sisteme de închidere cu mai multe puncte de blocare, antiefracție</p>
+              </div>
+            </div>
+            <div class="division__feature division__feature--dark">
+              <i class="fas fa-tape"></i>
+              <div>
+                <strong>Etanșare perimetrală profesională</strong>
+                <p>Benzi precomprimate, spumă cu celule închise — fără punți termice</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="division__products">
+            <h4 class="dark">Gama de produse:</h4>
+            <div class="product-tags product-tags--dark">
+              <span>Ferestre PVC</span>
+              <span>Ferestre 3D</span>
+              <span>Uși culisante</span>
+              <span>Uși rezidențiale</span>
+              <span>Sticlă laminată</span>
+              <span>Sticlă decorativă</span>
+              <span>Precadre</span>
+              <span>Benzi etanșare</span>
+            </div>
+          </div>
+
+          <div class="division__cta-group">
+            <button class="btn btn--primary" onclick="scrollToSection('contact')">
+              <i class="fas fa-ruler"></i>
+              Solicită Ofertă
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       DIVISIONS — IZOLATII SANATOASE
+  ============================================================ -->
+  <section class="division division--nature" id="izolatii">
+    <div class="division__bg division__bg--nature"></div>
+    <div class="container">
+      <div class="division__grid division__grid--reverse">
+        <div class="division__content">
+          <div class="division__label">
+            <span class="division__number">03</span>
+            <span class="division__tag">Divizia III</span>
+          </div>
+          <h2 class="division__title">
+            Izolații <em>Sănătoase</em>
+          </h2>
+          <p class="division__lead">
+            Izolație suflată cu <strong>fibre naturale de lemn STEICO</strong> — singura soluție
+            100% ecologică, fără chimicale, cu performanțe superioare atât iarna cât și vara.
+          </p>
+
+          <div class="eco-badges">
+            <div class="eco-badge">
+              <i class="fas fa-leaf"></i>
+              <span>100% Natural</span>
+            </div>
+            <div class="eco-badge">
+              <i class="fas fa-certificate"></i>
+              <span>PEFC Certificat</span>
+            </div>
+            <div class="eco-badge">
+              <i class="fas fa-home"></i>
+              <span>Casa Pasivă</span>
+            </div>
+            <div class="eco-badge">
+              <i class="fas fa-seedling"></i>
+              <span>Zero Chimicale</span>
+            </div>
+          </div>
+
+          <div class="division__features">
+            <div class="division__feature">
+              <i class="fas fa-snowflake"></i>
+              <div>
+                <strong>Performanță iarna și vara</strong>
+                <p>Reglează temperatura natural — rece vara, cald iarna</p>
+              </div>
+            </div>
+            <div class="division__feature">
+              <i class="fas fa-ban"></i>
+              <div>
+                <strong>Zero punți termice</strong>
+                <p>Sistem uniform, fără îmbinări — acoperire completă fără goluri</p>
+              </div>
+            </div>
+            <div class="division__feature">
+              <i class="fas fa-tint-slash"></i>
+              <div>
+                <strong>Control umiditate</strong>
+                <p>Reduce condensul și menține umiditatea optimă în interior</p>
+              </div>
+            </div>
+            <div class="division__feature">
+              <i class="fas fa-house-user"></i>
+              <div>
+                <strong>Aplicații multiple</strong>
+                <p>Poduri, mansarde, tavane, fațade — orice suprafață a casei tale</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="steico-highlight">
+            <div class="steico-logo">STEICO</div>
+            <div class="steico-text">
+              <strong>Producător german de referință</strong>
+              <p>Lider mondial în materiale de construcție din lemn natural</p>
+            </div>
+          </div>
+
+          <div class="division__cta-group">
+            <button class="btn btn--gold" onclick="scrollToSection('contact')">
+              <i class="fas fa-calculator"></i>
+              Calculează Izolația
+            </button>
+          </div>
+        </div>
+
+        <div class="division__visual">
+          <div class="division__mockup division__mockup--nature">
+            <div class="nature-visual">
+              <div class="wood-fibers">
+                <div class="fiber"></div>
+                <div class="fiber"></div>
+                <div class="fiber"></div>
+                <div class="fiber"></div>
+                <div class="fiber"></div>
+                <div class="fiber"></div>
+                <div class="fiber"></div>
+                <div class="fiber"></div>
+                <div class="fiber"></div>
+              </div>
+              <div class="nature-icons">
+                <div class="nature-icon"><i class="fas fa-leaf"></i></div>
+                <div class="nature-icon"><i class="fas fa-tree"></i></div>
+                <div class="nature-icon"><i class="fas fa-seedling"></i></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       HOW IT WORKS
+  ============================================================ -->
+  <section class="process section" id="process">
+    <div class="container">
+      <div class="section-header text-center">
+        <div class="section-label">Procesul Nostru</div>
+        <h2 class="section-title">Simplu, Transparent, <em>Profesional</em></h2>
+        <p class="section-subtitle">De la primul contact până la finalizare — suntem cu tine la fiecare pas</p>
+      </div>
+
+      <div class="process__steps">
+        <div class="process__step">
+          <div class="process__step-icon">
+            <i class="fas fa-phone-alt"></i>
+            <span class="process__step-number">01</span>
+          </div>
+          <h3>Contact Inițial</h3>
+          <p>Ne contactezi telefonic, prin email sau prin formularul de pe site. Îți răspundem în maximum 24 de ore.</p>
+        </div>
+
+        <div class="process__connector"><i class="fas fa-arrow-right"></i></div>
+
+        <div class="process__step">
+          <div class="process__step-icon">
+            <i class="fas fa-ruler-combined"></i>
+            <span class="process__step-number">02</span>
+          </div>
+          <h3>Măsurătoare Gratuită</h3>
+          <p>Specialiștii noștri vin la tine pentru măsurători precise și evaluare profesională, fără costuri.</p>
+        </div>
+
+        <div class="process__connector"><i class="fas fa-arrow-right"></i></div>
+
+        <div class="process__step">
+          <div class="process__step-icon">
+            <i class="fas fa-file-invoice-dollar"></i>
+            <span class="process__step-number">03</span>
+          </div>
+          <h3>Ofertă Detaliată</h3>
+          <p>Primești o ofertă completă și transparentă, fără costuri ascunse. Tu decizi când și cum vrem să colaborăm.</p>
+        </div>
+
+        <div class="process__connector"><i class="fas fa-arrow-right"></i></div>
+
+        <div class="process__step">
+          <div class="process__step-icon">
+            <i class="fas fa-hard-hat"></i>
+            <span class="process__step-number">04</span>
+          </div>
+          <h3>Montaj Profesional</h3>
+          <p>Echipa noastră calificată execută lucrarea la standardele convenite, în termenul stabilit.</p>
+        </div>
+
+        <div class="process__connector"><i class="fas fa-arrow-right"></i></div>
+
+        <div class="process__step">
+          <div class="process__step-icon">
+            <i class="fas fa-shield-alt"></i>
+            <span class="process__step-number">05</span>
+          </div>
+          <h3>Garanție & Suport</h3>
+          <p>Lucrarea finalizată vine cu garanție extinsă și suport post-instalare. Relația cu tine nu se termină la predare.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PROJECTS SECTION
+  ============================================================ -->
+  <section class="projects section section--gray" id="proiecte">
+    <div class="container">
+      <div class="section-header text-center">
+        <div class="section-label">Portofoliu</div>
+        <h2 class="section-title">Proiecte <em>Finalizate</em></h2>
+        <p class="section-subtitle">Peste 4.000 de locuințe transformate — fiecare, o poveste de succes</p>
+      </div>
+
+      <div class="projects__filter">
+        <button class="filter-btn active" data-filter="all">Toate</button>
+        <button class="filter-btn" data-filter="acoperis">Acoperiș</button>
+        <button class="filter-btn" data-filter="tamplarie">Tâmplărie</button>
+        <button class="filter-btn" data-filter="izolatii">Izolații</button>
+      </div>
+
+      <div class="projects__grid" id="projectsGrid">
+        <!-- Project Cards -->
+        <div class="project-card" data-category="acoperis">
+          <div class="project-card__image project-card__image--1">
+            <div class="project-card__overlay">
+              <span class="project-card__category">Acoperiș Sănătos</span>
+              <h4>Casă Unifamilială — București</h4>
+              <p>Sistem complet Bilka Steel, garanție 30 ani</p>
+              <button class="btn btn--sm btn--gold">Vezi Detalii</button>
+            </div>
+          </div>
+          <div class="project-card__info">
+            <span class="project-card__tag">Acoperiș</span>
+            <h4>Casă Unifamilială București</h4>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="tamplarie">
+          <div class="project-card__image project-card__image--2">
+            <div class="project-card__overlay">
+              <span class="project-card__category">Tâmplărie Sănătoasă</span>
+              <h4>Renovare Completă — Sector 3</h4>
+              <p>Ferestre PVC triple strat, IFT Rosenheim</p>
+              <button class="btn btn--sm btn--gold">Vezi Detalii</button>
+            </div>
+          </div>
+          <div class="project-card__info">
+            <span class="project-card__tag">Tâmplărie</span>
+            <h4>Renovare Completă Sector 3</h4>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="izolatii">
+          <div class="project-card__image project-card__image--3">
+            <div class="project-card__overlay">
+              <span class="project-card__category">Izolații Sănătoase</span>
+              <h4>Izolație Pod — Ilfov</h4>
+              <p>STEICO suflat, standard casă pasivă</p>
+              <button class="btn btn--sm btn--gold">Vezi Detalii</button>
+            </div>
+          </div>
+          <div class="project-card__info">
+            <span class="project-card__tag">Izolații</span>
+            <h4>Izolație Pod Ilfov</h4>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="acoperis">
+          <div class="project-card__image project-card__image--4">
+            <div class="project-card__overlay">
+              <span class="project-card__category">Acoperiș Sănătos</span>
+              <h4>Vilă Premium — Snagov</h4>
+              <p>Decra stone coated, garanție 50 ani</p>
+              <button class="btn btn--sm btn--gold">Vezi Detalii</button>
+            </div>
+          </div>
+          <div class="project-card__info">
+            <span class="project-card__tag">Acoperiș</span>
+            <h4>Vilă Premium Snagov</h4>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="tamplarie">
+          <div class="project-card__image project-card__image--5">
+            <div class="project-card__overlay">
+              <span class="project-card__category">Tâmplărie Sănătoasă</span>
+              <h4>Bloc Nou — Voluntari</h4>
+              <p>Uși rezidențiale și ferestre 3D</p>
+              <button class="btn btn--sm btn--gold">Vezi Detalii</button>
+            </div>
+          </div>
+          <div class="project-card__info">
+            <span class="project-card__tag">Tâmplărie</span>
+            <h4>Bloc Nou Voluntari</h4>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="izolatii">
+          <div class="project-card__image project-card__image--6">
+            <div class="project-card__overlay">
+              <span class="project-card__category">Izolații Sănătoase</span>
+              <h4>Fațadă Modernă — Chitila</h4>
+              <p>Izolație fațadă, STEICO exterior</p>
+              <button class="btn btn--sm btn--gold">Vezi Detalii</button>
+            </div>
+          </div>
+          <div class="project-card__info">
+            <span class="project-card__tag">Izolații</span>
+            <h4>Fațadă Modernă Chitila</h4>
+          </div>
+        </div>
+      </div>
+
+      <div class="projects__cta text-center">
+        <a href="https://bdmsystems.ro/proiecte/" target="_blank" class="btn btn--primary btn--lg">
+          <i class="fas fa-th-large"></i>
+          Vezi Toate Proiectele
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       TESTIMONIALS
+  ============================================================ -->
+  <section class="testimonials section" id="testimoniale">
+    <div class="container">
+      <div class="section-header text-center">
+        <div class="section-label">Ce Spun Clienții</div>
+        <h2 class="section-title">Satisfacția Ta, <em>Prioritatea Noastră</em></h2>
+      </div>
+
+      <div class="testimonials__grid">
+        <div class="testimonial-card testimonial-card--featured">
+          <div class="testimonial__stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            <i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <blockquote>
+            „Firma serioasă, mulțumesc! Am colaborat cu multe echipe în multe domenii și așa ceva mai rar — fără costuri ascunse, fără întârzieri, foarte flexibili. Echipa a lucrat foarte curat și cu atenție. Tot ce am discutat a fost și livrat."
+          </blockquote>
+          <div class="testimonial__author">
+            <div class="testimonial__avatar"><i class="fas fa-user"></i></div>
+            <div>
+              <strong>Client Mulțumit</strong>
+              <span>Acoperiș Sănătos — București</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial__stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            <i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <blockquote>
+            „Foarte mulțumit — a fost cel mai mic preț din toate ofertele primite, iar livrarea s-a făcut în condiții optime, chiar mai repede decât termenul stabilit."
+          </blockquote>
+          <div class="testimonial__author">
+            <div class="testimonial__avatar"><i class="fas fa-user"></i></div>
+            <div>
+              <strong>Andrei M.</strong>
+              <span>Acoperiș complet</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial__stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            <i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <blockquote>
+            „Recomand cu încredere! O echipă de profesioniști în toate etapele, de la primul contact până la montaj. Felicitări pentru profesionalism și modul în care a fost gestionat proiectul!"
+          </blockquote>
+          <div class="testimonial__author">
+            <div class="testimonial__avatar"><i class="fas fa-user"></i></div>
+            <div>
+              <strong>Elena & George P.</strong>
+              <span>Tâmplărie Sănătoasă</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CTA BANNER
+  ============================================================ -->
+  <section class="cta-banner">
+    <div class="cta-banner__bg"></div>
+    <div class="container cta-banner__content">
+      <div class="cta-banner__text">
+        <h2>Gata să îți transformi casa?</h2>
+        <p>Contactează-ne astăzi pentru o evaluare gratuită și o ofertă personalizată, fără nicio obligație.</p>
+      </div>
+      <div class="cta-banner__actions">
+        <a href="tel:0756034734" class="btn btn--gold btn--lg">
+          <i class="fas fa-phone"></i>
+          0756.034.734
+        </a>
+        <button class="btn btn--outline-white btn--lg" onclick="scrollToSection('contact')">
+          <i class="fas fa-envelope"></i>
+          Trimite Mesaj
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CONTACT SECTION
+  ============================================================ -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-header text-center">
+        <div class="section-label">Contact</div>
+        <h2 class="section-title">Hai să <em>Vorbim</em></h2>
+        <p class="section-subtitle">Suntem la dispoziția ta de luni până vineri, 08:00 — 18:00</p>
+      </div>
+
+      <div class="contact__grid">
+        <div class="contact__info">
+          <div class="contact__info-card">
+            <div class="contact__info-item">
+              <div class="contact__icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div>
+                <strong>Showroom & Sediu</strong>
+                <p>Prelungirea Ghencea, Nr. 95C<br />Sector 6, București, România</p>
+              </div>
+            </div>
+            <div class="contact__info-item">
+              <div class="contact__icon"><i class="fas fa-phone-alt"></i></div>
+              <div>
+                <strong>Telefon</strong>
+                <p><a href="tel:0756034734">0756.034.734</a></p>
+              </div>
+            </div>
+            <div class="contact__info-item">
+              <div class="contact__icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <strong>Email</strong>
+                <p><a href="mailto:office@bdmacoperis.ro">office@bdmacoperis.ro</a></p>
+              </div>
+            </div>
+            <div class="contact__info-item">
+              <div class="contact__icon"><i class="fas fa-clock"></i></div>
+              <div>
+                <strong>Program</strong>
+                <p>Luni — Vineri: 08:00 — 18:00<br />Sâmbătă: 09:00 — 14:00</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact__social">
+            <h4>Urmărește-ne</h4>
+            <div class="social-links">
+              <a href="https://www.facebook.com/BDM.ROOF.SYSTEM/" target="_blank" rel="noopener" class="social-link social-link--fb" aria-label="Facebook">
+                <i class="fab fa-facebook-f"></i>
+                <span>Facebook</span>
+              </a>
+              <a href="https://ro.linkedin.com/company/bdm-roof-system" target="_blank" rel="noopener" class="social-link social-link--li" aria-label="LinkedIn">
+                <i class="fab fa-linkedin-in"></i>
+                <span>LinkedIn</span>
+              </a>
+              <a href="https://www.youtube.com/channel/UCLQaxRGtUihfbdNPaMqp4ug/videos" target="_blank" rel="noopener" class="social-link social-link--yt" aria-label="YouTube">
+                <i class="fab fa-youtube"></i>
+                <span>YouTube</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact__map-placeholder">
+            <div class="map-icon"><i class="fas fa-map-marked-alt"></i></div>
+            <p>Prelungirea Ghencea 95C, Sector 6, București</p>
+            <a href="https://maps.google.com/?q=Prelungirea+Ghencea+95C+Sector+6+Bucuresti" target="_blank" rel="noopener" class="btn btn--sm btn--primary">
+              <i class="fas fa-directions"></i>
+              Deschide în Maps
+            </a>
+          </div>
+        </div>
+
+        <div class="contact__form-wrapper">
+          <form class="contact__form" id="contactForm" onsubmit="handleSubmit(event)">
+            <h3>Solicită Ofertă Gratuită</h3>
+
+            <div class="form__group">
+              <label for="service">Serviciul dorit</label>
+              <select name="service" id="service" required>
+                <option value="" disabled selected>Selectează divizia...</option>
+                <option value="acoperis">Acoperiș Sănătos</option>
+                <option value="tamplarie">Tâmplărie Sănătoasă</option>
+                <option value="izolatii">Izolații Sănătoase</option>
+                <option value="multiple">Mai multe servicii</option>
+              </select>
+            </div>
+
+            <div class="form__row">
+              <div class="form__group">
+                <label for="name">Nume complet *</label>
+                <input type="text" id="name" name="name" placeholder="Ion Popescu" required />
+              </div>
+              <div class="form__group">
+                <label for="phone">Telefon *</label>
+                <input type="tel" id="phone" name="phone" placeholder="07XX XXX XXX" required />
+              </div>
+            </div>
+
+            <div class="form__group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="email@exemplu.ro" />
+            </div>
+
+            <div class="form__group">
+              <label for="location">Locația proiectului</label>
+              <input type="text" id="location" name="location" placeholder="Oraș, Județ" />
+            </div>
+
+            <div class="form__group">
+              <label for="message">Descrierea proiectului</label>
+              <textarea id="message" name="message" rows="4" placeholder="Descrie pe scurt proiectul tău — suprafața, tipul acoperișului, cerințe speciale..."></textarea>
+            </div>
+
+            <div class="form__consent">
+              <label class="form__checkbox">
+                <input type="checkbox" required />
+                <span>Sunt de acord cu <a href="#" target="_blank">Politica de Confidențialitate</a> *</span>
+              </label>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full">
+              <i class="fas fa-paper-plane"></i>
+              Trimite Solicitarea
+            </button>
+
+            <p class="form__note"><i class="fas fa-lock"></i> Datele tale sunt protejate și nu vor fi partajate cu terți.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="container footer__top-grid">
+        <div class="footer__brand">
+          <div class="footer__logo">
+            <span class="logo-bdm">BDM</span>
+            <span class="logo-systems">SYSTEMS</span>
+          </div>
+          <p class="footer__tagline">Soluții performante și eficiente pentru construcții sănătoase, care generează economii în timp.</p>
+          <div class="footer__social">
+            <a href="https://www.facebook.com/BDM.ROOF.SYSTEM/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://ro.linkedin.com/company/bdm-roof-system" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://www.youtube.com/channel/UCLQaxRGtUihfbdNPaMqp4ug/videos" target="_blank" rel="noopener" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <div class="footer__col">
+          <h4>Divizii</h4>
+          <ul>
+            <li><a href="#acoperis"><i class="fas fa-chevron-right"></i> Acoperiș Sănătos</a></li>
+            <li><a href="#tamplarie"><i class="fas fa-chevron-right"></i> Tâmplărie Sănătoasă</a></li>
+            <li><a href="#izolatii"><i class="fas fa-chevron-right"></i> Izolații Sănătoase</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4>Companie</h4>
+          <ul>
+            <li><a href="#about"><i class="fas fa-chevron-right"></i> Despre Noi</a></li>
+            <li><a href="#proiecte"><i class="fas fa-chevron-right"></i> Proiecte</a></li>
+            <li><a href="#testimoniale"><i class="fas fa-chevron-right"></i> Testimoniale</a></li>
+            <li><a href="#contact"><i class="fas fa-chevron-right"></i> Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4>Contact Rapid</h4>
+          <ul class="footer__contact-list">
+            <li><i class="fas fa-phone"></i> <a href="tel:0756034734">0756.034.734</a></li>
+            <li><i class="fas fa-envelope"></i> <a href="mailto:office@bdmacoperis.ro">office@bdmacoperis.ro</a></li>
+            <li><i class="fas fa-map-marker-alt"></i> Prelungirea Ghencea 95C, Sector 6, București</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p>&copy; 2024 BDM Systems SRL · CUI RO30743503 · J40/11385/2012. Toate drepturile rezervate.</p>
+        <div class="footer__legal">
+          <a href="https://bdmsystems.ro/politica-de-confidentialitate/" target="_blank">Politică Confidențialitate</a>
+          <a href="https://bdmsystems.ro/termeni-si-conditii/" target="_blank">Termeni și Condiții</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Înapoi sus">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <div id="formSuccess" class="form-success-overlay" style="display:none;">
+    <div class="form-success-box">
+      <div class="form-success-icon"><i class="fas fa-check-circle"></i></div>
+      <h3>Mesaj Trimis!</h3>
+      <p>Îți vom răspunde în maximum 24 de ore. Mulțumim că ai ales BDM Systems!</p>
+      <button class="btn btn--primary" onclick="closeSuccess()">Închide</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
